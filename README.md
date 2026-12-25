@@ -6,7 +6,9 @@
 [![Build status](https://img.shields.io/github/actions/workflow/status/BrogrammerSimpletons/dotswarm/ci.yml?branch=main)](https://github.com/BrogrammerSimpletons/dotswarm/actions/workflows/ci.yml)
 [![MIT license](https://img.shields.io/npm/l/dotswarm)](https://github.com/BrogrammerSimpletons/dotswarm/blob/main/LICENSE)
 
-Particle text, logos, and images for websites. One line puts them on your page, and one function decides how every dot moves. Use a ready-made one, or write your own.
+Particle text, logos, and images for websites, in plain JavaScript or React. One line puts them on your page, and one function decides how every dot moves. Use a ready-made one, or write your own.
+
+This is the source code of [`dotswarm` on npm](https://www.npmjs.com/package/dotswarm). Its website, with guides and live examples, is [brogrammers.lol/en/dotswarm](https://brogrammers.lol/en/dotswarm).
 
 ![The word dotswarm, made of dots. A mouse pointer stirs it, then the same dots turn into a ring, a code symbol, a double helix, a galaxy, and back into the word](https://raw.githubusercontent.com/BrogrammerSimpletons/dotswarm/main/docs/dotswarm.webp)
 
